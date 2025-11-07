@@ -2,6 +2,7 @@
 
 A modern, AI-powered ERP dashboard interface for a School Management System, inspired by Perplexity AI, Notion, and Linear.app.
 
+
 ## Features
 
 - 🎨 **Modern Design**: Sleek dark theme with navy blue, graphite, and black tones
@@ -62,10 +63,7 @@ src/
 
 ---
 
-## 🚀 Live Demo
-🔗 **[View on Vercel](https://mintrix-erp-harsh.vercel.app)**
 
----
 
 ## 🧩 Tech Stack
 
@@ -109,5 +107,29 @@ src/
 - Performance trend charts
 - Activity feed
 - AI chat interface
+
+
+## 🚀 Live Demo
+🔗 **[View on Vercel](https://mintrix-erp-harsh.vercel.app)**
+
+---
+
+<img width="1366" height="1841" alt="screencapture-mintrix-ai-dashboard-vercel-app-2025-11-07-13_05_34" src="https://github.com/user-attachments/assets/f9515ee6-0dfb-4488-a961-54c701f9bbbb" />
+
+
+<img width="1366" height="1276" alt="screencapture-mintrix-ai-dashboard-vercel-app-reports-2025-11-07-13_08_19" src="https://github.com/user-attachments/assets/0e42de2a-11f5-4ae4-96cc-e6802e9e3756" />
+
+
+<img width="1366" height="789" alt="screencapture-mintrix-ai-dashboard-vercel-app-attendance-2025-11-07-13_08_04" src="https://github.com/user-attachments/assets/7f4ddaa2-afac-4d1a-b9d1-64cd2f2e3379" />
+
+
+
+<img width="1366" height="879" alt="screencapture-mintrix-ai-dashboard-vercel-app-students-2025-11-07-13_07_53" src="https://github.com/user-attachments/assets/6294a76f-3b88-419a-b957-ac8aab3a1d06" />
+
+
+<img width="1366" height="1841" alt="screencapture-mintrix-ai-dashboard-vercel-app-2025-11-07-13_05_34" src="https://github.com/user-attachments/assets/aeeeb63b-57b5-460e-b874-ddf17d341be1" />
+
+
+
 
 
